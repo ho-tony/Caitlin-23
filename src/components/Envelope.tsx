@@ -17,8 +17,7 @@ export function Envelope({ open, children }: EnvelopeProps) {
         aria-hidden="true"
         initial={false}
         animate={{ y: open ? '-46%' : '22%' }}
-        transition={open ? { ...spring.bouncy, delay: 0.45 } : spring.sof
-      }
+        transition={open ? { ...spring.bouncy, delay: 0.45 } : spring.soft}
       >
         <span />
         <span />
